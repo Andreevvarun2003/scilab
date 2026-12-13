@@ -123,3 +123,4 @@ Download the toolbox archive, then run `atomsInstall("path\to\archive")` from th
 Scilab is a registered trademark of Scilab Enterprises, now developed and distributed by the Scilab community under ESI Group. Windows, DirectX, and Java are trademarks of their respective owners. Feature availability and installer behavior differ between Scilab release branches.
 
 <!-- m:2eeeb4237f -->
+
